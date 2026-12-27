@@ -20,9 +20,9 @@
 
 ### 🛠️ Technologies & Tools
 
-- **Languages:** Dart, C#, HTML, CSS, JavaScript
-- **Frameworks:** Flutter
-- **Tools:** Git, GitHub, VS Code
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,flutter,html,css,js,git,github,vscode" />
+</p>
 
 ### 🚀 Featured Project
 
