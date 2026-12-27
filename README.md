@@ -26,9 +26,14 @@
 
 ### 🚀 Featured Project
 
-**Riwaa | رِواء**
 
-An Islamic all-in-one mobile application built with Flutter, focusing on offline accessibility and a clean user experience.
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| **Riwaa** | Islamic all-in-one mobile application with offline support. | Flutter, Dart |
+| **Modern HealthCare** | Healthcare-focused mobile application. | Flutter, Dart |
+
 
 ### 📫 Connect With Me
 
