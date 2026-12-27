@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**Mona-ah24/Mona-ah24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Muna Ahmed 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Final-Year Information Technology Student | Flutter & Dart Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Aspiring Mobile App Developer passionate about building useful and user-friendly applications.
+</p>
+
+---
+
+### 👩🏻‍💻 About Me | نبذة عني
+
+- 🎓 Final-Year IT Student at Seiyun University.
+- 📱 Interested in Mobile Application Development.
+- 💻 Currently learning Flutter & Dart.
+- 🌱 Exploring Software Engineering and Clean Architecture.
+
+طالبة تقنية معلومات في سنتي الأخيرة بجامعة سيئون، مهتمة بتطوير تطبيقات الهواتف وهندسة البرمجيات، وأسعى إلى بناء تطبيقات عملية تجمع بين جودة التصميم وكفاءة الأداء.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Dart, C#, HTML, CSS, JavaScript
+- **Frameworks:** Flutter
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Project
+
+**Riwaa | رِواء**
+
+An Islamic all-in-one mobile application built with Flutter, focusing on offline accessibility and a clean user experience.
+
+### 📫 Connect With Me
+
+- **LinkedIn:** [Muna Ahmed](https://www.linkedin.com/in/mona-ahmed-b61aa9384/)
+- **GitHub:** [Mona-ah24](https://github.com/Mona-ah24)
+
+---
+
+<p align="center">
+  <i>Always learning, building, and improving.</i>
+</p>
